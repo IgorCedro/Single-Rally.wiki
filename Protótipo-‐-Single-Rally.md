@@ -25,10 +25,8 @@
 <h2>Inovação/Criatividade</h2>
 
 <h2>Gerenciamento de escopo</h2>
-
-<p>Luz Verde: Múltiplas fases, definir tempos nas pistas, seleção de carros
-
-Luz Amarela: Modo carreira com progressão, inserindo carros mais rápidos e tempos menores para se bater. Diferenças significativas na dirigibilidade dos carros.
-
-Luz Vermelha: Rivais controlados por inteligência artificial correndo contra o jogador.</p>
-
+<ul>
+<li>Luz Verde: Múltiplas fases, definir tempos nas pistas, seleção de carros</li>
+<li>Luz Amarela: Modo carreira com progressão, inserindo carros mais rápidos e tempos menores para se bater. Diferenças significativas na dirigibilidade dos carros.</li>
+<li>Luz Vermelha: Rivais controlados por inteligência artificial correndo contra o jogador.</li>
+</ul>
