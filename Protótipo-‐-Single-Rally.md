@@ -16,9 +16,9 @@
 
 <h2>Conjunto de recursos</h2>
 
-<p>Recursos de jogabilidade: pistas diversas, veículos variados e sistema de controle intuitivo.
-   Recursos visuais: gráficos coloridos e interface limpa.
-   Recursos do áudio: trilha sonora e efeitos sonoros.
+<p>-Recursos de jogabilidade: pistas diversas, veículos variados e sistema de controle intuitivo.
+   -Recursos visuais: gráficos coloridos e interface limpa.
+   -Recursos do áudio: trilha sonora e efeitos sonoros.
 
 <h2>Funções da equipe</h2>
 Igor Capelazo: Game Designer
