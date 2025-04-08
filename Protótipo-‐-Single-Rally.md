@@ -17,6 +17,30 @@
 <h2>Conjunto de recursos</h2>
 
 <h2>Funções da equipe</h2>
+Igor Capelazo: Game Designer
+Responsável por definir a mecânica principal da corrida.
+Ex: aceleração, drift, obstáculos, colisões e curvas.
+Criar os layout das pistas, trajetos, curvas, terrenos diferentes, rampas, etc.
+Trabalhar com o programador.
+
+Igor Cedro: Programador
+Responsável por programar o comportamento do carro.
+Ex: aceleração, desaceleração, controle nas curvas.
+Implementar a câmera.
+Criar cronômetro, colisões, hud de tempo e velocidade.
+Fazer a lógica de vitória e derrota, reinício da corrida, menu inicial e fim de jogo.
+
+Jaime Sandim: Artista 2D
+Responsável por criar os sprites do carro, pista, obstáculos e elementos visuais.
+Ex: poeira, lama, bordas da pista.
+Criar uma interface limpa e minimalista
+Ex: cronômetro, botão de start, pause.
+
+Cesar Ichiro: Tester, documentador ou suporte técnico
+Responsável por testar as pistas e mecânicas frequentemente para verificar bugs e melhorar jogabilidade.
+Documentar decisões da equipe, anotar mudanças de mecânicas e ideias futuras.
+Ajudar com feedback visual.
+Auxiliar onde for necessário.
 
 <h2>A Competição</h2>
 
