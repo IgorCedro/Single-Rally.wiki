@@ -1,4 +1,4 @@
-<h1>((NOME DO JOGO AQUI))</h1>
+<h1>(Single Rally)</h1>
 <h2>Visão geral do jogo</h2>
 <ul>
 <li>Público-alvo: Fãs de automobilismo e esportes</li>
