@@ -24,6 +24,11 @@
 
 <h2>Inovação/Criatividade</h2>
 
+<p>-Variações de veículos;
+   -Mudanças climáticas;
+   -Música e efeitos sonoros;
+   -Pistas alternativas.
+
 <h2>Gerenciamento de escopo</h2>
 <ul>
 <li>Luz Verde: Múltiplas fases, definir tempos nas pistas, seleção de carros</li>
