@@ -1,4 +1,5 @@
-<h1>Visão geral do jogo</h1>
+<h1>((NOME DO JOGO AQUI))</h1>
+<h2>Visão geral do jogo</h2>
 <ul>
 <li>Público-alvo</li>
 <li>Tipo de jogo</li>
